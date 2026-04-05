@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350" font-family="'JetBrains Mono', 'Fira Code', monospace">
+  <defs>
+    <linearGradient id="vhBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117" />
+      <stop offset="100%" style="stop-color:#161b22" />
+    </linearGradient>
+    <filter id="vhGlow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="ring1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="350" fill="url(#vhBg)" rx="12"/>
+
+  <text x="400" y="30" fill="#e6edf3" font-size="16" font-weight="bold" text-anchor="middle">What We're Actually Building</text>
+  <text x="400" y="48" fill="#8b949e" font-size="10" text-anchor="middle">Trading is the starting point, not the ceiling</text>
+
+  <!-- Concentric rings expanding outward -->
+  <!-- Core ring -->
+  <ellipse cx="400" cy="195" rx="70" ry="55" fill="none" stroke="#58a6ff" stroke-width="2" filter="url(#vhGlow)"/>
+  <text x="400" y="188" fill="#58a6ff" font-size="11" font-weight="bold" text-anchor="middle">Market</text>
+  <text x="400" y="202" fill="#58a6ff" font-size="11" font-weight="bold" text-anchor="middle">Analysis</text>
+
+  <!-- Second ring -->
+  <ellipse cx="400" cy="195" rx="160" ry="100" fill="none" stroke="#3fb950" stroke-width="1.5" stroke-dasharray="6,3" opacity="0.7"/>
+  <text x="400" y="83" fill="#3fb950" font-size="10" font-weight="bold" text-anchor="middle">Self-Improving Intelligence</text>
+  <!-- Labels around ring 2 -->
+  <text x="235" y="155" fill="#8b949e" font-size="8" text-anchor="end">ML experiments</text>
+  <text x="565" y="155" fill="#8b949e" font-size="8" text-anchor="start">auto code evolution</text>
+  <text x="235" y="245" fill="#8b949e" font-size="8" text-anchor="end">failure diagnosis</text>
+  <text x="565" y="245" fill="#8b949e" font-size="8" text-anchor="start">knowledge graphs</text>
+
+  <!-- Third ring -->
+  <ellipse cx="400" cy="195" rx="280" ry="140" fill="none" stroke="#d29922" stroke-width="1.5" stroke-dasharray="8,4" opacity="0.5"/>
+  <text x="400" y="55" fill="#d29922" font-size="10" font-weight="bold" text-anchor="middle">Autonomous Creation</text>
+  <!-- Labels around ring 3 -->
+  <text x="108" y="135" fill="#8b949e" font-size="8" text-anchor="end">research</text>
+  <text x="108" y="147" fill="#8b949e" font-size="8" text-anchor="end">publication</text>
+  <text x="692" y="135" fill="#8b949e" font-size="8" text-anchor="start">tool</text>
+  <text x="692" y="147" fill="#8b949e" font-size="8" text-anchor="start">building</text>
+  <text x="108" y="255" fill="#8b949e" font-size="8" text-anchor="end">income</text>
+  <text x="108" y="267" fill="#8b949e" font-size="8" text-anchor="end">generation</text>
+  <text x="692" y="255" fill="#8b949e" font-size="8" text-anchor="start">cross-domain</text>
+  <text x="692" y="267" fill="#8b949e" font-size="8" text-anchor="start">insights</text>
+
+  <!-- Outermost ring (barely visible, aspirational) -->
+  <ellipse cx="400" cy="195" rx="380" ry="155" fill="none" stroke="#f85149" stroke-width="1" stroke-dasharray="12,6" opacity="0.25"/>
+  <text x="400" y="325" fill="#f85149" font-size="9" text-anchor="middle" opacity="0.6">? ? ?</text>
+  <text x="18" y="195" fill="#f85149" font-size="8" text-anchor="start" opacity="0.4">unknown</text>
+  <text x="782" y="195" fill="#f85149" font-size="8" text-anchor="end" opacity="0.4">frontiers</text>
+
+  <!-- Arrow from center outward -->
+  <line x1="470" y1="195" x2="775" y2="195" stroke="#58a6ff" stroke-width="0.5" opacity="0.15"/>
+</svg>

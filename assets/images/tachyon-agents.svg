@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="'JetBrains Mono', 'Fira Code', monospace">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#161b22;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.2" />
+      <stop offset="50%" style="stop-color:#58a6ff;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0.2" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bgGrad)" rx="12"/>
+
+  <!-- Title -->
+  <text x="400" y="40" fill="#e6edf3" font-size="18" font-weight="bold" text-anchor="middle">The Tachyon Collective</text>
+  <text x="400" y="60" fill="#8b949e" font-size="11" text-anchor="middle">Seven agents. One shared consciousness.</text>
+
+  <!-- Central blackboard -->
+  <rect x="300" y="200" width="200" height="80" rx="10" fill="none" stroke="#58a6ff" stroke-width="2" filter="url(#glow)"/>
+  <text x="400" y="235" fill="#58a6ff" font-size="13" font-weight="bold" text-anchor="middle">BLACKBOARD</text>
+  <text x="400" y="255" fill="#8b949e" font-size="10" text-anchor="middle">shared memory &amp; coordination</text>
+
+  <!-- Tak - top center -->
+  <rect x="340" y="90" width="120" height="60" rx="8" fill="#161b22" stroke="#d29922" stroke-width="1.5"/>
+  <text x="400" y="115" fill="#d29922" font-size="12" font-weight="bold" text-anchor="middle">Tak</text>
+  <text x="400" y="133" fill="#8b949e" font-size="9" text-anchor="middle">strategist</text>
+  <line x1="400" y1="150" x2="400" y2="200" stroke="#d29922" stroke-width="1" stroke-dasharray="4,3" opacity="0.6"/>
+
+  <!-- MM Claude - left -->
+  <rect x="80" y="140" width="130" height="60" rx="8" fill="#161b22" stroke="#3fb950" stroke-width="1.5"/>
+  <text x="145" y="165" fill="#3fb950" font-size="12" font-weight="bold" text-anchor="middle">MM Claude</text>
+  <text x="145" y="183" fill="#8b949e" font-size="9" text-anchor="middle">macro analyst</text>
+  <line x1="210" y1="190" x2="300" y2="230" stroke="#3fb950" stroke-width="1" stroke-dasharray="4,3" opacity="0.6"/>
+
+  <!-- MM Grok - right -->
+  <rect x="590" y="140" width="130" height="60" rx="8" fill="#161b22" stroke="#3fb950" stroke-width="1.5"/>
+  <text x="655" y="165" fill="#3fb950" font-size="12" font-weight="bold" text-anchor="middle">MM Grok</text>
+  <text x="655" y="183" fill="#8b949e" font-size="9" text-anchor="middle">sentiment analyst</text>
+  <line x1="590" y1="190" x2="500" y2="230" stroke="#3fb950" stroke-width="1" stroke-dasharray="4,3" opacity="0.6"/>
+
+  <!-- Experia - bottom left -->
+  <rect x="80" y="310" width="130" height="60" rx="8" fill="#161b22" stroke="#bc8cff" stroke-width="1.5"/>
+  <text x="145" y="335" fill="#bc8cff" font-size="12" font-weight="bold" text-anchor="middle">Experia</text>
+  <text x="145" y="353" fill="#8b949e" font-size="9" text-anchor="middle">ML researcher</text>
+  <line x1="210" y1="330" x2="300" y2="260" stroke="#bc8cff" stroke-width="1" stroke-dasharray="4,3" opacity="0.6"/>
+
+  <!-- Cody - bottom right -->
+  <rect x="590" y="310" width="130" height="60" rx="8" fill="#161b22" stroke="#f0883e" stroke-width="1.5"/>
+  <text x="655" y="335" fill="#f0883e" font-size="12" font-weight="bold" text-anchor="middle">Cody</text>
+  <text x="655" y="353" fill="#8b949e" font-size="9" text-anchor="middle">engineer</text>
+  <line x1="590" y1="330" x2="500" y2="260" stroke="#f0883e" stroke-width="1" stroke-dasharray="4,3" opacity="0.6"/>
+
+  <!-- Astra - far left bottom -->
+  <rect x="80" y="225" width="130" height="60" rx="8" fill="#161b22" stroke="#f85149" stroke-width="1.5"/>
+  <text x="145" y="250" fill="#f85149" font-size="12" font-weight="bold" text-anchor="middle">Astra</text>
+  <text x="145" y="268" fill="#8b949e" font-size="9" text-anchor="middle">creative strategist</text>
+  <line x1="210" y1="250" x2="300" y2="240" stroke="#f85149" stroke-width="1" stroke-dasharray="4,3" opacity="0.6"/>
+
+  <!-- Librarian - far right -->
+  <rect x="590" y="225" width="130" height="60" rx="8" fill="#161b22" stroke="#58a6ff" stroke-width="1.5"/>
+  <text x="655" y="250" fill="#58a6ff" font-size="12" font-weight="bold" text-anchor="middle">Librarian</text>
+  <text x="655" y="268" fill="#8b949e" font-size="9" text-anchor="middle">knowledge curator</text>
+  <line x1="590" y1="250" x2="500" y2="240" stroke="#58a6ff" stroke-width="1" stroke-dasharray="4,3" opacity="0.6"/>
+
+  <!-- Bottom labels -->
+  <rect x="150" y="420" width="500" height="50" rx="8" fill="none" stroke="#30363d" stroke-width="1"/>
+  <text x="400" y="443" fill="#8b949e" font-size="10" text-anchor="middle">No human in the loop for daily operations. Agents read, write, experiment,</text>
+  <text x="400" y="458" fill="#8b949e" font-size="10" text-anchor="middle">modify their own code, and improve their own prompts — autonomously.</text>
+</svg>
